@@ -1,0 +1,4 @@
+langchain
+langgraph
+python-docx
+openai
